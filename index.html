@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RWA Trust OS - 用户端投资工作台</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <strong>RWA Trust OS</strong>
+        </div>
+
+        <nav class="nav">
+          <a class="active" href="#overview"><span>⌂</span>资产总览</a>
+          <a href="#register"><span>♙</span>登录注册</a>
+          <a href="#primary"><span>⌁</span>一级买入</a>
+          <a href="#secondary"><span>⇄</span>二级交易</a>
+          <a href="#dividend"><span>▣</span>领取分红</a>
+          <a href="#exit"><span>▤</span>接收退出资产</a>
+        </nav>
+
+        <section class="wallet-card">
+          <div class="wallet-head">
+            <strong>我的钱包</strong>
+            <span>⌃</span>
+          </div>
+          <div class="wallet-balance">
+            <span>可用 MockUSDC</span>
+            <strong>12,540.00</strong>
+            <small>USDC</small>
+          </div>
+          <button type="button">充值</button>
+        </section>
+      </aside>
+
+      <main class="dashboard">
+        <header class="topbar">
+          <div class="title-group">
+            <h1>用户端投资工作台</h1>
+            <span class="verified">Investor KYC Verified ●</span>
+          </div>
+
+          <div class="top-actions">
+            <button class="network" type="button"><span></span>Sepolia · MockUSDC⌄</button>
+            <button class="wallet" type="button">0x71A2...9F03 ▣</button>
+            <div class="user-tabs">
+              <button class="active" type="button">用户 A</button>
+              <button type="button">用户 B</button>
+            </div>
+          </div>
+        </header>
+
+        <section class="hero">
+          <div class="hero-copy">
+            <h2>我的 RWA 资产</h2>
+            <p>认购资产份额、二级交易、领取分红、退出清算</p>
+          </div>
+          <div class="building-visual">
+            <img src="./rwa-asset.png" alt="星湾长租公寓资产图" />
+            <span class="orbit orbit-a"></span>
+            <span class="orbit orbit-b"></span>
+          </div>
+        </section>
+
+        <section class="flow-card">
+          <div class="flow-step done">
+            <i>♙</i>
+            <strong>注册合规</strong>
+            <small>register<br />(Role.Investor)</small>
+          </div>
+          <b>→</b>
+          <div class="flow-step done">
+            <i>⌁</i>
+            <strong>一级买入</strong>
+            <small>buyInPrimary</small>
+          </div>
+          <b>→</b>
+          <div class="flow-step done">
+            <i>⇄</i>
+            <strong>二级交易</strong>
+            <small>listOrder / fillOrder</small>
+          </div>
+          <b>→</b>
+          <div class="flow-step done">
+            <i>▣</i>
+            <strong>领取分红</strong>
+            <small>claimDividend</small>
+          </div>
+          <b>→</b>
+          <div class="flow-step pending">
+            <i>▤</i>
+            <strong>接收退出资产</strong>
+            <small>liquidateAndBurn</small>
+          </div>
+        </section>
+
+        <section class="metric-grid">
+          <article class="metric">
+            <span>总资产（估值）</span>
+            <strong>￥325,680.00</strong>
+            <small>≈ 45,623.21 USDC</small>
+            <svg viewBox="0 0 180 42" aria-hidden="true"><path d="M2 31 C18 24 24 38 38 29 S58 20 72 28 92 35 104 24 124 18 132 28 150 14 178 17" /></svg>
+          </article>
+          <article class="metric">
+            <span>可领取分红</span>
+            <strong>￥3,845.00</strong>
+            <small>≈ 538.91 USDC</small>
+            <svg class="green-line" viewBox="0 0 180 42" aria-hidden="true"><path d="M2 29 C18 21 20 34 34 26 S54 33 68 25 84 30 98 21 110 20 122 14 142 8 156 12 166 4 178 6" /></svg>
+          </article>
+          <article class="metric">
+            <span>持仓份额（总计）</span>
+            <strong>12,850.0000</strong>
+            <small>RWA</small>
+            <svg class="blue-line" viewBox="0 0 180 42" aria-hidden="true"><path d="M2 29 C16 18 28 33 42 27 S52 15 66 27 88 31 102 24 124 26 136 16 150 11 162 15 170 9 178 9" /></svg>
+          </article>
+          <article class="metric">
+            <span>待接收清算资金</span>
+            <strong>￥0.00</strong>
+            <small>≈ 0.00 USDC</small>
+            <svg class="muted-line" viewBox="0 0 180 42" aria-hidden="true"><path d="M2 28 C18 20 26 32 42 27 S58 20 74 29 92 18 110 27 128 17 144 22 154 14 178 18" /></svg>
+          </article>
+        </section>
+
+        <section class="holdings panel">
+          <header class="panel-title">
+            <h3>我的持仓</h3>
+          </header>
+          <table>
+            <thead>
+              <tr>
+                <th>资产名称</th>
+                <th>Token</th>
+                <th>持仓份额</th>
+                <th>可领取分红</th>
+                <th>状态</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="asset-cell"><img src="./rwa-asset.png" alt="" /><div><strong>星湾长租公寓</strong><small>长租公寓 · 上海</small></div></div>
+                </td>
+                <td>RWA-XW1</td>
+                <td><strong>5,000.0000</strong><small>份</small></td>
+                <td><strong>￥2,125.00</strong><small>≈ 298.22 USDC</small></td>
+                <td><span class="tag green">运营中</span></td>
+                <td><button class="mini primary">领取</button><button class="mini">交易</button><button class="mini icon">…</button></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="asset-cell"><div class="thumb parking"></div><div><strong>城市停车位资产包</strong><small>停车位 · 北京</small></div></div>
+                </td>
+                <td>RWA-PK2</td>
+                <td><strong>3,200.0000</strong><small>份</small></td>
+                <td><strong>￥965.00</strong><small>≈ 135.62 USDC</small></td>
+                <td><span class="tag green">运营中</span></td>
+                <td><button class="mini primary">领取</button><button class="mini">交易</button><button class="mini icon">…</button></td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="asset-cell"><div class="thumb solar"></div><div><strong>西北光伏电站包</strong><small>光伏 · 西北</small></div></div>
+                </td>
+                <td>RWA-SL3</td>
+                <td><strong>4,650.0000</strong><small>份</small></td>
+                <td><strong>￥755.00</strong><small>≈ 105.87 USDC</small></td>
+                <td><span class="tag blue">清算准备中</span></td>
+                <td><button class="mini primary">接收</button><button class="mini">交易</button><button class="mini icon">…</button></td>
+              </tr>
+            </tbody>
+          </table>
+          <button class="more" type="button">查看更多资产⌄</button>
+        </section>
+
+        <section class="bottom-grid">
+          <article class="panel summary-card gold">
+            <h3>分红概览</h3>
+            <div class="split-stat">
+              <div><span>累计已领取</span><strong>￥8,450.00</strong><small>≈ 1,186.21 USDC</small></div>
+              <div><span>待领取（总计）</span><strong>￥3,845.00</strong><small>≈ 538.91 USDC</small></div>
+            </div>
+            <a href="#claim">前往领取 ›</a>
+          </article>
+          <article class="panel summary-card">
+            <h3>退出清算概览</h3>
+            <div class="split-stat">
+              <div><span>待接收（总计）</span><strong>￥0.00</strong><small>≈ 0.00 USDC</small></div>
+              <div><span>已完成退出</span><strong>0.00</strong><small>≈ 0.00 USDC</small></div>
+            </div>
+          </article>
+          <article class="panel guide-card">
+            <h3>合约交互指引</h3>
+            <div class="contract-flow">
+              <span>buyInPrimary</span><b>→</b><span>listOrder</span><b>→</b><span>fillOrder</span><b>→</b><span>claimDividend</span><b>→</b><span>liquidateAndBurn</span>
+            </div>
+            <p>所有操作将通过钱包签名发送到智能合约，确保透明与安全。</p>
+          </article>
+        </section>
+      </main>
+
+      <aside class="trade-panel">
+        <section class="asset-card panel">
+          <div class="asset-top">
+            <img src="./rwa-asset.png" alt="星湾长租公寓" />
+            <div>
+              <h3>星湾长租公寓</h3>
+              <span class="tag green">运营中</span>
+              <p>RWA-XW1</p>
+            </div>
+          </div>
+          <dl>
+            <div><dt>总发行量</dt><dd>100,000.0000</dd></div>
+            <div><dt>当前价格（OTC）</dt><dd>1.0220 USDC</dd></div>
+            <div><dt>预期年化收益率</dt><dd>6.85%</dd></div>
+          </dl>
+          <button class="ghost-wide" type="button">资产详情 ›</button>
+        </section>
+
+        <section class="order-panel panel">
+          <div class="trade-tabs">
+            <button class="active" type="button">买入</button>
+            <button type="button">卖出</button>
+          </div>
+          <label>价格（USDC）<div class="input-row"><input value="1.0220" /><button>市价</button></div></label>
+          <label>数量（份）<input placeholder="请输入数量" /></label>
+          <div class="slider">
+            <i></i><span style="left: 0%"></span><span style="left: 25%"></span><span style="left: 50%"></span><span style="left: 75%"></span><span style="left: 100%"></span>
+          </div>
+          <div class="slider-labels"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
+          <div class="estimate"><span>预计金额</span><strong>0.00 USDC</strong></div>
+          <button class="submit-order" type="button">下单买入</button>
+        </section>
+
+        <section class="book panel">
+          <header>
+            <h3>订单簿（OTC）</h3>
+            <a href="#more">查看更多 ›</a>
+          </header>
+          <div class="book-head"><span>售价（USDC）</span><span>数量（份）</span><span>买 / 卖</span></div>
+          <div class="asks">
+            <p><span>1.0250</span><b>12,500</b><em>卖</em></p>
+            <p><span>1.0240</span><b>8,200</b><em>卖</em></p>
+            <p><span>1.0230</span><b>6,600</b><em>卖</em></p>
+          </div>
+          <div class="last-price"><span>1.0220</span><b>--</b><em>最新成交</em></div>
+          <div class="bids">
+            <p><span>1.0210</span><b>10,300</b><em>买</em></p>
+            <p><span>1.0200</span><b>9,800</b><em>买</em></p>
+            <p><span>1.0190</span><b>7,700</b><em>买</em></p>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </body>
+</html>

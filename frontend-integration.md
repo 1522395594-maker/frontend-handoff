@@ -22,9 +22,11 @@
 
 | 文件 | 用途 |
 |---|---|
-| `src/contracts/rwaContracts.ts` | 合约地址占位、ABI、角色枚举、精度配置 |
-| `src/contracts/rwaFrontendMap.ts` | 页面菜单、按钮、合约函数、前置 approve 映射 |
-| `src/data/rwaMockData.ts` | 前端展示用资产、持仓、订单 mock 数据 |
+| `frontend-handoff/rwaContracts.ts` | 合约地址占位、ABI、角色枚举、精度配置 |
+| `frontend-handoff/rwaFrontendMap.ts` | 页面菜单、按钮、合约函数、前置 approve 映射 |
+| `frontend-handoff/rwaMockData.ts` | 前端展示用资产、持仓、订单 mock 数据 |
+| `frontend-handoff/rwaUiSpec.ts` | 页面结构、组件拆分、表单字段、状态清单 |
+| `frontend-handoff/ui-implementation-spec.md` | 给前端的人类可读 UI 实现说明 |
 
 ## 3. 唯一需要后端/部署方补充的东西
 
